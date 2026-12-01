@@ -1,57 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230" role="img" aria-label="Animated iMessage-style intro">
-  <defs>
-    <style>
-      .message {
-        opacity: 0;
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: show 12s infinite;
-      }
-      .message-1 { animation-delay: 0.6s; }
-      .message-2 { animation-delay: 3.6s; }
-      .message-3 { animation-delay: 6.6s; }
-      .message-4 { animation-delay: 9.6s; }
 
-      @keyframes show {
-        0% { opacity: 0; transform: translateY(8px) scale(0.96); }
-        12% { opacity: 1; transform: translateY(0) scale(1.02); }
-        22% { opacity: 1; transform: translateY(0) scale(1); }
-        36% { opacity: 0; transform: translateY(-2px) scale(0.98); }
-        100% { opacity: 0; transform: translateY(-2px) scale(0.98); }
-      }
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="913" viewBox="0 0 800 913" role="img" aria-label="Animated iMessage conversation" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<style>
+.message { opacity: 0; animation: pop 0.4s ease-out forwards; }
+.message-1 { animation-delay: 0.4s; }
+.message-2 { animation-delay: 1.4s; }
+.message-3 { animation-delay: 2.8s; }
+.message-4 { animation-delay: 4s; }
+.message-5 { animation-delay: 5.2s; }
+.message-6 { animation-delay: 6.4s; }
+.message-7 { animation-delay: 7.6s; }
+.message-8 { animation-delay: 8.8s; }
+.message-9 { animation-delay: 10s; }
+.message-10 { animation-delay: 11.2s; }
+.message-11 { animation-delay: 12.4s; }
+.message-12 { animation-delay: 13.6s; }
+.message-13 { animation-delay: 14.8s; }
+.message-14 { animation-delay: 16s; }
+@keyframes pop {
+  from { opacity:0; transform:translateY(9px) scale(.96); }
+  to { opacity:1; transform:translateY(0) scale(1); }
+}
+.outgoing { fill:#007AFF; }
+.incoming { fill:#E9E9EB; }
+.out-text { fill:white; font:15px Helvetica,Arial,sans-serif; }
+.in-text { fill:#111; font:15px Helvetica,Arial,sans-serif; }
+.timestamp { fill:#8E8E93; font:12px Helvetica,Arial,sans-serif; text-anchor:middle; }
+.header { fill:#111; font:600 16px Helvetica,Arial,sans-serif; text-anchor:middle; }
+</style>
+</defs>
 
-      .bubble-right { fill: #2ecc71; filter: url(#shadow); }
-      .text-right { fill: #ffffff; font: 15px Helvetica, Arial, sans-serif; text-anchor: middle; }
-      .text-left { text-anchor: start; }
-    </style>
+<rect width="800" height="913" rx="18" fill="#FFFFFF"/>
 
-    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#0f6b2f" flood-opacity="0.35" />
-    </filter>
-  </defs>
+<!-- Header -->
+<rect width="800" height="65" fill="#F9F9F9"/>
+<path d="M0 65 H800" stroke="#D9D9D9"/>
+<path d="M28 27 L18 33 L28 39" fill="none" stroke="#007AFF" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="400" cy="24" r="18" fill="#C7D9EA"/>
+<text x="400" y="30" text-anchor="middle" font-family="Arial" font-size="16" fill="#355B7A">P</text>
+<text x="400" y="57" class="header">Patryk</text>
+<text x="400" y="88" class="timestamp">iMessage</text>
 
-  <rect width="800" height="230" fill="#f5f5f7" rx="18" />
+<g class="message message-1">
+<rect x="608" y="105" width="172" height="43" rx="19" class="outgoing"/>
+<text x="630" y="132" class="out-text">Hey, I'm Patryk! 👋</text>
+</g>
 
-  <g class="message message-1">
-    <rect x="580" y="16" width="180" height="44" rx="18" class="bubble-right" />
-    <text x="670" y="44" class="text-right">Hi, this is Patryk!</text>
-  </g>
+<g class="message message-2">
+<rect x="317" y="162" width="463" height="43" rx="19" class="outgoing"/>
+<text x="339" y="189" class="out-text">I study Data Science, AI &amp; Economics at Minerva University 🎓</text>
+</g>
 
-  <g class="message message-2">
-    <rect x="430" y="64" width="330" height="52" rx="18" class="bubble-right" />
-    <text x="450" y="86" class="text-right text-left">
-      <tspan x="450" dy="0">I'm passionate about Data Science,</tspan>
-      <tspan x="450" dy="18">Machine Learning and Economics!</tspan>
-    </text>
-  </g>
+<g class="message message-3">
+<rect x="20" y="219" width="294" height="43" rx="19" class="incoming"/>
+<text x="42" y="246" class="in-text">What's your professional experience?</text>
+</g>
 
-  <g class="message message-3">
-    <rect x="430" y="120" width="330" height="44" rx="18" class="bubble-right" />
-    <text x="595" y="148" class="text-right">I love aviation and autonomous vehicles!</text>
-  </g>
+<g class="message message-4">
+<rect x="327" y="276" width="453" height="43" rx="19" class="outgoing"/>
+<text x="349" y="303" class="out-text">This summer, I interned at Cisco as a Project Specialist Intern</text>
+</g>
 
-  <g class="message message-4">
-    <rect x="520" y="172" width="240" height="44" rx="18" class="bubble-right" />
-    <text x="640" y="200" class="text-right">Take me to a hackathon!</text>
-  </g>
-</svg>
+<g class="message message-5">
+<rect x="484" y="333" width="296" height="43" rx="19" class="outgoing"/>
+<text x="506" y="360" class="out-text">I've also published policy research 📚</text>
+</g>
+
+<g class="message message-6">
+<rect x="593" y="390" width="187" height="43" rx="19" class="outgoing"/>
+<text x="615" y="417" class="out-text">at Minerva University.</text>
+</g>
+
+<g class="message message-7">
+<rect x="278" y="447" width="502" height="43" rx="19" class="outgoing"/>
+<text x="300" y="474" class="out-text">I interned in Product Management at Samyang in South Korea 🇰🇷</text>
+</g>
+
+<g class="message message-8">
+<rect x="374" y="504" width="406" height="43" rx="19" class="outgoing"/>
+<text x="396" y="531" class="out-text">And Strategy Consulting at LDC Hotels in Taipei 🇹🇼</text>
+</g>
+
+<g class="message message-9">
+<rect x="20" y="561" width="309" height="43" rx="19" class="incoming"/>
+<text x="42" y="588" class="in-text">What are some fun facts about you? 🤔</text>
+</g>
+
+<g class="message message-10">
+<rect x="585" y="618" width="195" height="43" rx="19" class="outgoing"/>
+<text x="607" y="645" class="out-text">I've lived in 7 countries</text>
+</g>
+
+<g class="message message-11">
+<rect x="344" y="675" width="436" height="43" rx="19" class="outgoing"/>
+<text x="366" y="702" class="out-text">Travelled 126,000 miles ✈️ 5.1 times around the world! 🌍</text>
+</g>
+
+<g class="message message-12">
+<rect x="536" y="732" width="244" height="43" rx="19" class="outgoing"/>
+<text x="558" y="759" class="out-text">HYROX, boxing &amp; aviation 🥊</text>
+</g>
+
+<g class="message message-13">
+<rect x="424" y="789" width="356" height="43" rx="19" class="outgoing"/>
+<text x="446" y="816" class="out-text">Currently working on an AI Safety capstone 🤖</text>
+</g>
+
+<g class="message message-14">
+<rect x="401" y="846" width="379" height="43" rx="19" class="outgoing"/>
+<text x="423" y="873" class="out-text">Ask me about airlines &amp; food around the world! 🍜</text>
+</g>
+
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozNjZiMTIzMi1lYTMwLTQyNDctYjUzOC05MjliNmZmNzRiYWMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPvDs8ODUjJK6VCxcnTqBHkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmOWRkNTc1NS1iMDA5LTQwYjItYmM5OC00ZjdjNjBhYzExZmFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoZibwBj6b5u/gAAHk+S4pZQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggsR3N170QaxwvEYZa43YuNOQSj1LYnRUrruxHJQ06WDKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDpqOI7mB+o6hlkbn9BvX6YAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGIb/wXpQASiVCr5LVo78wsRqwKkfHvWkWSfvEIcGVkBZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRI4Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjM2NmIxMjMyLWVhMzAtNDI0Ny1iNTM4LTkyOWI2ZmY3NGJhYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM0MzM1OTUxLTZmMjItNDZmMy1iOTFkLTQ2M2MzMjM2NWZjZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCxHc3XvRBrHC8Rhlrjdi405BKPUtidFSuu7EclDTpYMqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggl7tKpQ1G4IKP+LZkdMp1hyiSYXFM6DnsTMCt/GrE452iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggk5EDXaLjEk5mMewujIV5qmDJg6hDSlZQwXJHMKrrLN10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDy14QSixyuYmrrNu3892SyEH3J1dQNz/UF9XDRC0EidgOPmgPbM4ND/yHnXthgHalEFuoBMUVvEownBjAhnLyk=</c2pa:manifest></metadata></svg>
